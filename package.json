@@ -2,7 +2,7 @@
   "name": "somenice-links",
   "version": "0.1.0",
   "private": true,
-  "license": "All Rights Reserved",
+  "license": "SEE LICENSE IN LICENSE",
   "scripts": {
     "dev": "next dev",
     "build": "next build",

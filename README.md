@@ -265,7 +265,7 @@ npm start
 
 ## 📄 **License**
 
-All Rights Reserved © 2024
+MIT + NO CLAUDE License (MITNC-1.0). See [LICENSE](LICENSE).
 
 ---
 
